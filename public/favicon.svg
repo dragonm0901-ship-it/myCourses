@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5F38" />
+      <stop offset="100%" stop-color="#E04520" />
+    </linearGradient>
+    <linearGradient id="blackGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D2D2D" />
+      <stop offset="100%" stop-color="#1A1A1A" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Base shadow -->
+  <path d="M50 85 L85 65 L50 45 L15 65 Z" fill="#E6E8EF" />
+  
+  <!-- Black layered pages/books -->
+  <path d="M50 75 L85 55 L50 35 L15 55 Z" fill="url(#blackGrad)" />
+  <path d="M15 55 L50 75 L50 82 L15 62 Z" fill="#0A0A0A" />
+  <path d="M85 55 L50 75 L50 82 L85 62 Z" fill="#222222" />
+
+  <!-- Orange layered pages/books -->
+  <path d="M50 55 L85 35 L50 15 L15 35 Z" fill="url(#orangeGrad)" />
+  <path d="M15 35 L50 55 L50 62 L15 42 Z" fill="#CC3D17" />
+  <path d="M85 35 L50 55 L50 62 L85 42 Z" fill="#F0522D" />
+  
+  <!-- Bright accent shape -->
+  <polygon points="50,15 65,24 50,33 35,24" fill="#FF8D6D" opacity="0.6"/>
+</svg>
